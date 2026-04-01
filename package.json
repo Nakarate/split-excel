@@ -14,7 +14,7 @@
     "@types/xlsx": "^0.0.35",
     "exceljs": "^4.4.0",
     "googleapis": "^166.0.0",
-    "next": "16.0.3",
+    "next": "16.0.10",
     "papaparse": "^5.5.3",
     "react": "19.2.0",
     "react-dom": "19.2.0",
